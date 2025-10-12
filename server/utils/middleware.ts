@@ -208,7 +208,7 @@ export const rateLimit = (maxRequests: number = 100, windowMs: number = 15 * 60 
 export const corsHandler = async (event: any) => {
   const origin = getHeader(event, 'origin')
   const allowedOrigins = [
-    'http://localhost:3000',
+    'https://localhost:3000',
     'https://ulink.id',
     'https://www.ulink.id'
   ]

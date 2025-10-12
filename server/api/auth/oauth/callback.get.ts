@@ -16,7 +16,7 @@ export default defineEventHandler(async (event) => {
   console.log('OAUTH - GET /auth/oauth/callback - Callback de OAuth')
 
   // Obtener query parameters manualmente desde la URL
-  const url = new URL(event.node.req.url || '', `http://${event.node.req.headers.host}`)
+  const url = new URL(event.node.req.url || '', `https://${event.node.req.headers.host}`)
   const query = Object.fromEntries(url.searchParams)
   
   const code = query.code

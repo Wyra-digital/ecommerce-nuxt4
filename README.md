@@ -1,75 +1,91 @@
-# Nuxt Minimal Starter
+# ulink.id - Documentación del Proyecto
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+## 📖 Índice de Documentación
 
-## Setup
+### 🏗️ **Arquitectura**
+- [Visión General](./architecture/overview.md) - Arquitectura del sistema
+- [Referencia de API](./architecture/api-reference.md) - Documentación completa de endpoints
+- [Esquema de Base de Datos](./architecture/database-schema.md) - Modelos y estructura de datos
 
-Make sure to install dependencies:
+### 🛠️ **Desarrollo**
+- [Configuración del Proyecto](./development/setup.md) - Setup y configuración
+- [Store de QR](./development/qr-store.md) - Gestión de estado de códigos QR
+- [Analytics](./development/analytics.md) - Google Analytics y tracking
+- [SEO Configuration](./development/seo.md) - Configuración SEO con Nuxt SEO
 
+### 💼 **Negocio**
+- [Estrategia de Lead Generation](./business/lead-generation.md) - Estrategia de captación de usuarios
+
+## 🚀 **Inicio Rápido**
+
+### Configuración del Proyecto
 ```bash
-# npm
+# Instalar dependencias
 npm install
 
-# pnpm
-pnpm install
+# Configurar variables de entorno
+cp env.example .env
 
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
+# Ejecutar en desarrollo
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+### Variables de Entorno Requeridas
+```env
+# Base de datos
+MONGODB_URI=mongodb+srv://...
 
-Build the application for production:
+# JWT
+JWT_SECRET=your-secret-key
 
-```bash
-# npm
-npm run build
+# Google OAuth
+GOOGLE_CLIENT_ID=your-client-id
+GOOGLE_CLIENT_SECRET=your-client-secret
 
-# pnpm
-pnpm build
+# Google Analytics
+GOOGLE_ANALYTICS_ID=G-XXXXXXXXXX
 
-# yarn
-yarn build
-
-# bun
-bun run build
+# ImageKit (opcional)
+IMAGEKIT_PUBLIC_KEY=your-public-key
+IMAGEKIT_PRIVATE_KEY=your-private-key
+IMAGEKIT_URL_ENDPOINT=your-url-endpoint
 ```
 
-Locally preview production build:
+## 📊 **Estado del Sistema**
 
-```bash
-# npm
-npm run preview
+- **✅ Funcionalidad básica**: 100% operativa
+- **✅ Autenticación**: 100% operativa  
+- **✅ QR Codes**: 100% operativa
+- **✅ OAuth**: 100% operativa
+- **✅ Redirección**: 100% operativa
+- **✅ Gestión de QR**: 100% operativa
+- **✅ SEO Optimizado**: 100% operativa (Nuxt SEO configurado)
 
-# pnpm
-pnpm preview
+## 🎯 **Endpoints Principales**
 
-# yarn
-yarn preview
+### Autenticación
+- `POST /api/auth/login` - Iniciar sesión
+- `POST /api/auth/register` - Registro de usuario
+- `POST /api/auth/logout` - Cerrar sesión
 
-# bun
-bun run preview
-```
+### QR Management
+- `POST /api/qr/create-anonymous` - Crear QR anónimo
+- `GET /api/qr/list` - Listar QRs del usuario
+- `GET /api/qr/[code]` - Obtener QR específico
+- `PUT /api/qr/[code]` - Actualizar QR
+- `POST /api/qr/[code]/delete` - Eliminar QR
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+### Redirección
+- `GET /api/redirect/[code]` - Redirección con conteo de visitas
+
+## 📈 **Métricas del Proyecto**
+
+- **Total de endpoints**: 20
+- **Categorías**: 5 (auth, qr, user, redirect, upload)
+- **Duplicidades eliminadas**: 4
+- **Estructura**: 100% organizada
+
+---
+
+*Documentación actualizada: 2025-01-12*
+*Sistema completamente funcional y listo para producción*

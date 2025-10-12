@@ -212,7 +212,7 @@ IMAGEKIT_URL_ENDPOINT=your-url-endpoint
 1. Crear proyecto en Google Cloud Console
 2. Habilitar Google+ API
 3. Configurar URLs de redirección:
-   - Desarrollo: `http://localhost:3000/api/auth/oauth/callback`
+   - Desarrollo: `https://localhost:3000/api/auth/oauth/callback`
    - Producción: `https://ulink.id/api/auth/oauth/callback`
 
 ---

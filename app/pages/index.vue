@@ -246,6 +246,10 @@ import { Input } from '@/components/ui/input'
 import { gsap } from 'gsap'
 import { CSSPlugin } from 'gsap/CSSPlugin'
 
+// Configurar SEO para la página principal
+const { setHomeSEO } = useSEO()
+setHomeSEO()
+
 // Estado del formulario
 const formData = ref({
   url: ''

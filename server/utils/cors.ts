@@ -9,9 +9,9 @@ export function configureCORS(event: any) {
   
   // Orígenes permitidos por defecto (desarrollo)
   const defaultAllowedOrigins = [
-    'http://localhost:3000',
-    'http://localhost:3001', 
-    'http://127.0.0.1:3000',
+    'https://localhost:3000',
+    'https://localhost:3001', 
+    'https://127.0.0.1:3000',
     'https://ulink.id',
     'https://www.ulink.id'
   ]

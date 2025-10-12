@@ -17,6 +17,7 @@ export default defineNuxtConfig({
     '@pinia/nuxt',
     'v-gsap-nuxt',
     'nuxt-gtag',
+    '@nuxtjs/seo',
   ],
 
   icon: {
@@ -69,7 +70,7 @@ export default defineNuxtConfig({
     initMode: 'manual', // Modo manual para respetar consentimiento de cookies
     config: {
       page_title: 'ulink.id - Códigos QR Dinámicos',
-      page_location: 'https://ulink.id'
+      page_location: 'https://www.ulink.id'
     },
     initCommands: [
       // Configurar consent mode por defecto
@@ -86,6 +87,48 @@ export default defineNuxtConfig({
     ]
   },
 
+  // Configuración SEO con Nuxt SEO
+  site: {
+    url: 'https://www.ulink.id',
+    name: 'ulink.id - Códigos QR Dinámicos',
+    description: 'Crea, gestiona y comparte códigos QR dinámicos de forma gratuita. Redirige a cualquier URL y obtén estadísticas detalladas de visitas.',
+    defaultLocale: 'es'
+  },
+
+  // Configuración de robots
+  robots: {
+    indexable: true,
+    disallow: ['/api/', '/admin/', '/user/'],
+    sitemap: 'https://www.ulink.id/sitemap.xml'
+  },
+
+  // Configuración de sitemap
+  sitemap: {
+    sources: [
+      '/api/sitemap'
+    ]
+  },
+
+  // Configuración de Open Graph
+  ogImage: {
+    enabled: true,
+    defaults: {
+      width: 1200,
+      height: 630,
+      alt: 'ulink.id - Códigos QR Dinámicos'
+    }
+  },
+
+  // Configuración de Schema.org
+  schemaOrg: {
+    identity: {
+      type: 'Organization',
+      name: 'ulink.id',
+      url: 'https://www.ulink.id',
+      logo: 'https://www.ulink.id/logo.png'
+    }
+  },
+
   runtimeConfig: {
     imagekitPublicKey: process.env.IMAGEKIT_PUBLIC_KEY,
     imagekitPrivateKey: process.env.IMAGEKIT_PRIVATE_KEY,
@@ -95,4 +138,5 @@ export default defineNuxtConfig({
       imagekitUrlEndpoint: process.env.IMAGEKIT_URL_ENDPOINT
     }
   },
+
 })

@@ -90,6 +90,5 @@ qrCodeSchema.index({ code: 1, isActive: 1 })
 qrCodeSchema.index({ userId: 1, createdAt: -1 })
 qrCodeSchema.index({ userId: 1, isActive: 1, createdAt: -1 })
 qrCodeSchema.index({ visits: -1 })
-qrCodeSchema.index({ expiresAt: 1 })
 
 export const QRCode = mongoose.model<IQRCode>('QRCode', qrCodeSchema)

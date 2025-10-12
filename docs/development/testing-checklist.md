@@ -517,7 +517,7 @@
 - **Códigos QR**: Generar códigos únicos para cada test
 
 ### **Ambientes**
-- **Desarrollo**: `http://localhost:3000`
+- **Desarrollo**: `https://localhost:3000`
 - **Staging**: `https://staging.ulink.id`
 - **Producción**: `https://ulink.id`
 

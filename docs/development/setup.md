@@ -78,7 +78,7 @@ ulink/
    - Habilitar Google+ API
    - Crear credenciales OAuth 2.0
 2. **Configurar URLs de redirección**:
-   - Desarrollo: `http://localhost:3000/api/auth/oauth/callback`
+   - Desarrollo: `https://localhost:3000/api/auth/oauth/callback`
    - Producción: `https://ulink.id/api/auth/oauth/callback`
 3. **Obtener credenciales**:
    - Client ID

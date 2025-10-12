@@ -1,4 +1,5 @@
 import { nanoid } from 'nanoid'
+import { isValidQRCode } from './qr-validation'
 
 /**
  * Genera un código único para QR
@@ -15,16 +16,6 @@ export function generateQRCode(length: number = 8): string {
   return result
 }
 
-/**
- * Valida si un código QR es válido
- * @param code Código a validar
- * @returns true si es válido
- */
-export function isValidQRCode(code: string): boolean {
-  // Solo letras y números (sin guiones)
-  const regex = /^[a-zA-Z0-9]+$/
-  return regex.test(code) && code.length >= 3 && code.length <= 10
-}
 
 /**
  * Genera un código QR personalizado

@@ -30,7 +30,7 @@ export interface RefreshTokenPayload {
 export const AuthClients = {
   'web-app': {
     name: 'ulink.id Web App',
-    allowed_origins: ['http://localhost:3000', 'https://ulink.id'],
+    allowed_origins: ['https://localhost:3000', 'https://ulink.id'],
     access_token_lifetime: 604800,    // 7 días
     refresh_token_lifetime: 30        // 30 días
   }
