@@ -102,11 +102,9 @@ export default defineNuxtConfig({
     sitemap: 'https://www.ulink.id/sitemap.xml'
   },
 
-  // Configuración de sitemap
+  // Configuración de sitemap - Automático
   sitemap: {
-    sources: [
-      '/api/sitemap'
-    ]
+    // Nuxt SEO generará automáticamente el sitemap
   },
 
   // Configuración de Open Graph
