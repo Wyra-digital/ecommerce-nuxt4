@@ -21,6 +21,12 @@ const SERVICE_SECURITY_STORAGE = 'security_storage'
 export default defineNuxtPlugin(() => {
   if (import.meta.server) return
 
+  // No mostrar consentimiento de cookies en páginas de redirección
+  const route = useRoute()
+  if (route.params.code) {
+    return
+  }
+
   const { gtag, initialize } = useGtag()
   let gtagInitialized = false
 
@@ -58,19 +64,19 @@ export default defineNuxtPlugin(() => {
           cookies: [
             {
               name: /^_ga/,
-              domain: '.ulink.id'
+              domain: '.example.com'
             },
             {
               name: '_gid',
-              domain: '.ulink.id'
+              domain: '.example.com'
             },
             {
               name: '_gat',
-              domain: '.ulink.id'
+              domain: '.example.com'
             },
             {
               name: '_gcl_au',
-              domain: '.ulink.id'
+              domain: '.example.com'
             }
           ]
         },

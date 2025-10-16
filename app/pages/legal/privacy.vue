@@ -35,7 +35,7 @@
           @click="goBack"
         >
           <Icon name="lucide:arrow-left" class="w-4 h-4" />
-          <span>Volver a ulink.id</span>
+          <span>Volver a example.com</span>
         </Button>
       </div>
 
@@ -49,10 +49,10 @@
           <section class="mb-8">
             <h2 class="text-2xl font-semibold text-gray-900 mb-4 border-b border-border pb-2">1. Introducción</h2>
             <p class="text-gray-700 leading-relaxed">
-              En ulink.id, nos comprometemos a proteger tu privacidad y datos personales. Esta Política de Privacidad explica cómo recopilamos, utilizamos, almacenamos y protegemos tu información cuando utilizas nuestro servicio de generación de códigos QR.
+              En example.com, nos comprometemos a proteger tu privacidad y datos personales. Esta Política de Privacidad explica cómo recopilamos, utilizamos, almacenamos y protegemos tu información cuando utilizas nuestro servicio de generación de códigos QR.
             </p>
             <p class="text-gray-700 leading-relaxed mt-4">
-              Al utilizar ulink.id, aceptas las prácticas descritas en esta política. Si no estás de acuerdo, por favor no utilices nuestro servicio.
+              Al utilizar example.com, aceptas las prácticas descritas en esta política. Si no estás de acuerdo, por favor no utilices nuestro servicio.
             </p>
           </section>
 
@@ -60,9 +60,9 @@
           <section class="mb-8">
             <h2 class="text-2xl font-semibold text-gray-900 mb-4 border-b border-border pb-2">2. Responsable del Tratamiento</h2>
             <div class="bg-gray-50 p-4 rounded-lg">
-              <p class="text-gray-700"><strong>Empresa:</strong> ulink.id</p>
-              <p class="text-gray-700"><strong>Email:</strong> privacy@ulink.id</p>
-              <p class="text-gray-700"><strong>Web:</strong> https://ulink.id</p>
+              <p class="text-gray-700"><strong>Empresa:</strong> example.com</p>
+              <p class="text-gray-700"><strong>Email:</strong> privacy@example.com</p>
+              <p class="text-gray-700"><strong>Web:</strong> https://example.com</p>
             </div>
           </section>
 
@@ -164,7 +164,7 @@
               <li><strong>Limitación:</strong> Restringir el uso de tus datos</li>
             </ul>
             <p class="text-gray-700 leading-relaxed mt-4">
-              Para ejercer estos derechos, contacta con nosotros en <strong>privacy@ulink.id</strong>
+              Para ejercer estos derechos, contacta con nosotros en <strong>privacy@example.com</strong>
             </p>
           </section>
 
@@ -206,8 +206,8 @@
                 Si tienes preguntas sobre esta Política de Privacidad o sobre el tratamiento de tus datos personales, puedes contactarnos:
               </p>
               <ul class="text-gray-700 space-y-1">
-                <li><strong>Email:</strong> helloulink.id</li>
-                <li><strong>Web:</strong> https://ulink.id/legal/privacy</li>
+                <li><strong>Email:</strong> helloexample.com</li>
+                <li><strong>Web:</strong> https://example.com/legal/privacy</li>
                 <li><strong>Respuesta:</strong> Te responderemos en un plazo máximo de 30 días</li>
               </ul>
             </div>
@@ -223,9 +223,9 @@ import { gsap } from 'gsap'
 
 // Meta tags para SEO
 useHead({
-  title: 'Política de Privacidad - ulink.id',
+  title: 'Política de Privacidad - example.com',
   meta: [
-    { name: 'description', content: 'Política de privacidad de ulink.id. Conoce cómo protegemos y tratamos tus datos personales en nuestro servicio de generación de códigos QR.' },
+    { name: 'description', content: 'Política de privacidad de example.com. Conoce cómo protegemos y tratamos tus datos personales en nuestro servicio de generación de códigos QR.' },
     { name: 'robots', content: 'index, follow' }
   ]
 })

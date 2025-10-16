@@ -8,7 +8,7 @@ import { User } from '../../../models'
 // Helper function para obtener URLs según el entorno
 function getBaseUrl() {
   const protocol = process.env.NODE_ENV === 'production' ? 'https' : 'http'
-  const host = process.env.NODE_ENV === 'production' ? 'www.ulink.id' : 'localhost:3000'
+  const host = process.env.NODE_ENV === 'production' ? 'www.example.com' : 'localhost:3000'
   return { protocol, host, baseUrl: `${protocol}://${host}` }
 }
 

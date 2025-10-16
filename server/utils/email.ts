@@ -14,17 +14,17 @@ const createTransporter = () => {
   })
 }
 
-// Plantillas de correo siguiendo el estilo de ulink.id
+// Plantillas de correo siguiendo el estilo de example.com
 export const emailTemplates = {
   welcome: (name: string, verificationCode?: string) => ({
-    subject: '¡Bienvenido a ulink.id! 🎉',
+    subject: '¡Bienvenido a example.com! 🎉',
     html: `
       <!DOCTYPE html>
       <html>
       <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Bienvenido a ulink.id</title>
+        <title>Bienvenido a example.com</title>
         <style>
           * { margin: 0; padding: 0; box-sizing: border-box; }
           body { 
@@ -103,13 +103,13 @@ export const emailTemplates = {
         <div class="container">
           <div class="header">
             <div class="badge">✅ Generador de Códigos QR Gratuito</div>
-            <h1>¡Bienvenido a ulink.id! 🎉</h1>
+            <h1>¡Bienvenido a example.com! 🎉</h1>
             <p>Tu plataforma para crear códigos QR dinámicos</p>
           </div>
           <div class="content">
             <h2>Hola ${name},</h2>
-            <p>¡Gracias por registrarte en ulink.id! Estamos emocionados de tenerte en nuestra comunidad.</p>
-            <p>Con ulink.id puedes:</p>
+            <p>¡Gracias por registrarte en example.com! Estamos emocionados de tenerte en nuestra comunidad.</p>
+            <p>Con example.com puedes:</p>
             <ul>
               <li>✅ Crear códigos QR dinámicos al instante</li>
               <li>✅ Gestionar todos tus códigos desde tu dashboard</li>
@@ -120,15 +120,15 @@ export const emailTemplates = {
             <p><strong>Código de verificación:</strong> <span class="code">${verificationCode}</span></p>
             ` : ''}
             <div style="text-align: center;">
-              <a href="https://ulink.id/user" class="button">Ir a mi Dashboard</a>
+              <a href="https://example.com/user" class="button">Ir a mi Dashboard</a>
             </div>
             <p>Si tienes alguna pregunta, no dudes en contactarnos.</p>
             <p>¡Que disfrutes creando códigos QR!</p>
-            <p><strong>El equipo de ulink.id</strong></p>
+            <p><strong>El equipo de example.com</strong></p>
           </div>
           <div class="footer">
-            <p>Este correo fue enviado desde no-reply@ulink.id</p>
-            <p>© 2025 ulink.id - Todos los derechos reservados</p>
+            <p>Este correo fue enviado desde no-reply@example.com</p>
+            <p>© 2025 example.com - Todos los derechos reservados</p>
           </div>
         </div>
       </body>
@@ -137,7 +137,7 @@ export const emailTemplates = {
   }),
 
   passwordReset: (name: string, resetLink: string) => ({
-    subject: 'Restablece tu contraseña - ulink.id',
+    subject: 'Restablece tu contraseña - example.com',
     html: `
       <!DOCTYPE html>
       <html>
@@ -234,11 +234,11 @@ export const emailTemplates = {
           <div class="header">
             <div class="badge">🔒 Recuperación de Cuenta</div>
             <h1>Restablece tu contraseña</h1>
-            <p>ulink.id - Recuperación de cuenta</p>
+            <p>example.com - Recuperación de cuenta</p>
           </div>
           <div class="content">
             <h2>Hola ${name},</h2>
-            <p>Recibimos una solicitud para restablecer la contraseña de tu cuenta en ulink.id.</p>
+            <p>Recibimos una solicitud para restablecer la contraseña de tu cuenta en example.com.</p>
             <div style="text-align: center;">
               <a href="${resetLink}" class="button">Restablecer Contraseña</a>
             </div>
@@ -253,11 +253,11 @@ export const emailTemplates = {
             <p>Si el botón no funciona, copia y pega este enlace en tu navegador:</p>
             <div class="link-box">${resetLink}</div>
             <p>Si tienes problemas, contacta con nuestro equipo de soporte.</p>
-            <p><strong>El equipo de ulink.id</strong></p>
+            <p><strong>El equipo de example.com</strong></p>
           </div>
           <div class="footer">
-            <p>Este correo fue enviado desde no-reply@ulink.id</p>
-            <p>© 2025 ulink.id - Todos los derechos reservados</p>
+            <p>Este correo fue enviado desde no-reply@example.com</p>
+            <p>© 2025 example.com - Todos los derechos reservados</p>
           </div>
         </div>
       </body>
@@ -266,7 +266,7 @@ export const emailTemplates = {
   }),
 
   emailVerification: (name: string, verificationCode: string) => ({
-    subject: 'Verifica tu email - ulink.id',
+    subject: 'Verifica tu email - example.com',
     html: `
       <!DOCTYPE html>
       <html>
@@ -344,20 +344,20 @@ export const emailTemplates = {
           <div class="header">
             <div class="badge">📧 Verificación de Email</div>
             <h1>Verifica tu email</h1>
-            <p>ulink.id - Confirmación de cuenta</p>
+            <p>example.com - Confirmación de cuenta</p>
           </div>
           <div class="content">
             <h2>Hola ${name},</h2>
-            <p>Para completar tu registro en ulink.id, necesitamos verificar tu dirección de email.</p>
+            <p>Para completar tu registro en example.com, necesitamos verificar tu dirección de email.</p>
             <p>Usa este código de verificación:</p>
             <div class="code">${verificationCode}</div>
             <p>Este código expirará en 10 minutos por seguridad.</p>
             <p>Si no solicitaste esta verificación, ignora este correo.</p>
-            <p><strong>El equipo de ulink.id</strong></p>
+            <p><strong>El equipo de example.com</strong></p>
           </div>
           <div class="footer">
-            <p>Este correo fue enviado desde no-reply@ulink.id</p>
-            <p>© 2025 ulink.id - Todos los derechos reservados</p>
+            <p>Este correo fue enviado desde no-reply@example.com</p>
+            <p>© 2025 example.com - Todos los derechos reservados</p>
           </div>
         </div>
       </body>
@@ -367,7 +367,7 @@ export const emailTemplates = {
 
   // Plantilla para notificaciones de QR
   qrNotification: (name: string, qrTitle: string, qrCode: string, visits: number) => ({
-    subject: `Tu QR "${qrTitle}" tiene ${visits} visitas - ulink.id`,
+    subject: `Tu QR "${qrTitle}" tiene ${visits} visitas - example.com`,
     html: `
       <!DOCTYPE html>
       <html>
@@ -458,7 +458,7 @@ export const emailTemplates = {
           <div class="header">
             <div class="badge">📊 Estadísticas de QR</div>
             <h1>¡Tu QR está siendo usado!</h1>
-            <p>ulink.id - Notificación de actividad</p>
+            <p>example.com - Notificación de actividad</p>
           </div>
           <div class="content">
             <h2>Hola ${name},</h2>
@@ -469,14 +469,14 @@ export const emailTemplates = {
             </div>
             <p>¡Sigue así! Tu contenido está llegando a más personas.</p>
             <div style="text-align: center;">
-              <a href="https://ulink.id/user" class="button">Ver Dashboard</a>
+              <a href="https://example.com/user" class="button">Ver Dashboard</a>
             </div>
             <p>Si no quieres recibir estas notificaciones, puedes desactivarlas en tu perfil.</p>
-            <p><strong>El equipo de ulink.id</strong></p>
+            <p><strong>El equipo de example.com</strong></p>
           </div>
           <div class="footer">
-            <p>Este correo fue enviado desde no-reply@ulink.id</p>
-            <p>© 2025 ulink.id - Todos los derechos reservados</p>
+            <p>Este correo fue enviado desde no-reply@example.com</p>
+            <p>© 2025 example.com - Todos los derechos reservados</p>
           </div>
         </div>
       </body>
@@ -486,7 +486,7 @@ export const emailTemplates = {
 
   // Plantilla para confirmación de cambio de contraseña
   passwordChanged: (name: string) => ({
-    subject: 'Contraseña actualizada - ulink.id',
+    subject: 'Contraseña actualizada - example.com',
     html: `
       <!DOCTYPE html>
       <html>
@@ -571,7 +571,7 @@ export const emailTemplates = {
           <div class="header">
             <div class="badge">🔒 Seguridad de Cuenta</div>
             <h1>Contraseña actualizada</h1>
-            <p>ulink.id - Confirmación de seguridad</p>
+            <p>example.com - Confirmación de seguridad</p>
           </div>
           <div class="content">
             <h2>Hola ${name},</h2>
@@ -581,7 +581,7 @@ export const emailTemplates = {
             </div>
             <p>Si no realizaste este cambio, contacta con nuestro equipo de soporte inmediatamente.</p>
             <div style="text-align: center;">
-              <a href="https://ulink.id/user" class="button">Ir a mi Dashboard</a>
+              <a href="https://example.com/user" class="button">Ir a mi Dashboard</a>
             </div>
             <p>Para mantener tu cuenta segura, te recomendamos:</p>
             <ul>
@@ -589,11 +589,11 @@ export const emailTemplates = {
               <li>No compartir tus credenciales</li>
               <li>Revisar regularmente la actividad de tu cuenta</li>
             </ul>
-            <p><strong>El equipo de ulink.id</strong></p>
+            <p><strong>El equipo de example.com</strong></p>
           </div>
           <div class="footer">
-            <p>Este correo fue enviado desde no-reply@ulink.id</p>
-            <p>© 2025 ulink.id - Todos los derechos reservados</p>
+            <p>Este correo fue enviado desde no-reply@example.com</p>
+            <p>© 2025 example.com - Todos los derechos reservados</p>
           </div>
         </div>
       </body>
@@ -613,7 +613,7 @@ export const sendEmail = async (to: string, subject: string, html: string) => {
     const transporter = createTransporter()
     
     const mailOptions = {
-      from: `ulink.id <no-reply@ulink.id>`,
+      from: `example.com <no-reply@example.com>`,
       to,
       subject,
       html

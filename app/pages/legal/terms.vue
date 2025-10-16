@@ -35,7 +35,7 @@
           @click="goBack"
         >
           <Icon name="lucide:arrow-left" class="w-4 h-4" />
-          <span>Volver a ulink.id</span>
+          <span>Volver a example.com</span>
         </Button>
       </div>
 
@@ -49,7 +49,7 @@
           <section class="mb-8">
             <h2 class="text-2xl font-semibold text-gray-900 mb-4 border-b border-border pb-2">1. Aceptación de los Términos</h2>
             <p class="text-gray-700 leading-relaxed">
-              Al acceder y utilizar ulink.id, aceptas estar sujeto a estos Términos y Condiciones de Uso. Si no estás de acuerdo con alguna parte de estos términos, no debes utilizar nuestro servicio.
+              Al acceder y utilizar example.com, aceptas estar sujeto a estos Términos y Condiciones de Uso. Si no estás de acuerdo con alguna parte de estos términos, no debes utilizar nuestro servicio.
             </p>
           </section>
 
@@ -57,7 +57,7 @@
           <section class="mb-8">
             <h2 class="text-2xl font-semibold text-gray-900 mb-4 border-b border-border pb-2">2. Descripción del Servicio</h2>
             <p class="text-gray-700 leading-relaxed mb-4">
-              ulink.id es un servicio que permite a los usuarios:
+              example.com es un servicio que permite a los usuarios:
             </p>
             <ul class="list-disc pl-6 text-gray-700 space-y-2">
               <li>Generar códigos QR para URLs</li>
@@ -71,7 +71,7 @@
           <section class="mb-8">
             <h2 class="text-2xl font-semibold text-gray-900 mb-4 border-b border-border pb-2">3. Uso Aceptable</h2>
             <p class="text-gray-700 leading-relaxed mb-4">
-              Al utilizar ulink.id, te comprometes a:
+              Al utilizar example.com, te comprometes a:
             </p>
             <ul class="list-disc pl-6 text-gray-700 space-y-2">
               <li>No utilizar el servicio para actividades ilegales o maliciosas</li>
@@ -112,7 +112,7 @@
           <section class="mb-8">
             <h2 class="text-2xl font-semibold text-gray-900 mb-4 border-b border-border pb-2">6. Propiedad Intelectual</h2>
             <p class="text-gray-700 leading-relaxed mb-4">
-              El servicio ulink.id y su contenido están protegidos por derechos de autor y otras leyes de propiedad intelectual. Conservamos todos los derechos sobre nuestro servicio.
+              El servicio example.com y su contenido están protegidos por derechos de autor y otras leyes de propiedad intelectual. Conservamos todos los derechos sobre nuestro servicio.
             </p>
             <p class="text-gray-700 leading-relaxed">
               Los códigos QR que generes son tuyos, pero nos reservamos el derecho de moderar su contenido según estos términos.
@@ -171,8 +171,8 @@
                 Si tienes preguntas sobre estos Términos y Condiciones, puedes contactarnos:
               </p>
               <ul class="text-gray-700 space-y-1">
-                <li><strong>Email:</strong> helloulink.id</li>
-                <li><strong>Web:</strong> https://ulink.id/legal/terms</li>
+                <li><strong>Email:</strong> helloexample.com</li>
+                <li><strong>Web:</strong> https://example.com/legal/terms</li>
                 <li><strong>Respuesta:</strong> Te responderemos en un plazo máximo de 30 días</li>
               </ul>
             </div>
@@ -188,9 +188,9 @@ import { gsap } from 'gsap'
 
 // Meta tags para SEO
 useHead({
-  title: 'Términos y Condiciones - ulink.id',
+  title: 'Términos y Condiciones - example.com',
   meta: [
-    { name: 'description', content: 'Términos y condiciones de uso de ulink.id. Conoce las reglas y condiciones para utilizar nuestro servicio de generación de códigos QR.' },
+    { name: 'description', content: 'Términos y condiciones de uso de example.com. Conoce las reglas y condiciones para utilizar nuestro servicio de generación de códigos QR.' },
     { name: 'robots', content: 'index, follow' }
   ]
 })

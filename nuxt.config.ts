@@ -66,11 +66,11 @@ export default defineNuxtConfig({
 
   // Configuración de Google Analytics
   gtag: {
-    id: 'G-10QK72FFEP',
+    id: '',
     initMode: 'manual', // Modo manual para respetar consentimiento de cookies
     config: {
-      page_title: 'ulink.id - Códigos QR Dinámicos',
-      page_location: 'https://www.ulink.id'
+      page_title: 'example.com - Códigos QR Dinámicos',
+      page_location: 'https://www.example.com'
     },
     initCommands: [
       // Configurar consent mode por defecto
@@ -89,8 +89,8 @@ export default defineNuxtConfig({
 
   // Configuración SEO con Nuxt SEO
   site: {
-    url: 'https://www.ulink.id',
-    name: 'ulink.id - Códigos QR Dinámicos',
+    url: 'https://www.example.com',
+    name: 'example.com - Códigos QR Dinámicos',
     description: 'Crea, gestiona y comparte códigos QR dinámicos de forma gratuita. Redirige a cualquier URL y obtén estadísticas detalladas de visitas.',
     defaultLocale: 'es'
   },
@@ -99,7 +99,7 @@ export default defineNuxtConfig({
   robots: {
     indexable: true,
     disallow: ['/api/', '/admin/', '/user/'],
-    sitemap: 'https://www.ulink.id/sitemap.xml'
+    sitemap: 'https://www.example.com/sitemap.xml'
   },
 
   // Configuración de sitemap - Automático
@@ -113,7 +113,7 @@ export default defineNuxtConfig({
     defaults: {
       width: 1200,
       height: 630,
-      alt: 'ulink.id - Códigos QR Dinámicos'
+      alt: 'example.com - Códigos QR Dinámicos'
     }
   },
 
@@ -121,9 +121,9 @@ export default defineNuxtConfig({
   schemaOrg: {
     identity: {
       type: 'Organization',
-      name: 'ulink.id',
-      url: 'https://www.ulink.id',
-      logo: 'https://www.ulink.id/logo.png'
+      name: 'example.com',
+      url: 'https://www.example.com',
+      logo: 'https://www.example.com/logo.png'
     }
   },
 

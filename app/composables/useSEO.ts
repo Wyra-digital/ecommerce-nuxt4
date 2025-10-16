@@ -1,5 +1,5 @@
 /**
- * Composable para manejar SEO dinámico en ulink.id
+ * Composable para manejar SEO dinámico en example.com
  * Proporciona funciones para configurar metadatos, Open Graph y Schema.org
  */
 
@@ -95,7 +95,7 @@ export const useSEO = () => {
     qrCode: string
   }) => {
     setPageSEO({
-      title: `${qrData.title} - ulink.id`,
+      title: `${qrData.title} - example.com`,
       description: qrData.description,
       image: qrData.qrCode,
       url: qrData.url,
@@ -130,10 +130,10 @@ export const useSEO = () => {
    */
   const setHomeSEO = () => {
     setPageSEO({
-      title: 'ulink.id - Códigos QR Dinámicos',
+      title: 'example.com - Códigos QR Dinámicos',
       description: 'Crea, gestiona y comparte códigos QR dinámicos de forma gratuita. Redirige a cualquier URL y obtén estadísticas detalladas de visitas. Sin límites, sin costos.',
-      image: 'https://www.ulink.id/icon-512x512.png',
-      url: 'https://www.ulink.id',
+      image: 'https://www.example.com/icon-512x512.png',
+      url: 'https://www.example.com',
       type: 'website'
     })
 
@@ -141,25 +141,25 @@ export const useSEO = () => {
     useSchemaOrg([
       {
         '@type': 'WebSite',
-        name: 'ulink.id',
-        url: 'https://www.ulink.id',
+        name: 'example.com',
+        url: 'https://www.example.com',
         description: 'Plataforma para crear y gestionar códigos QR dinámicos',
         potentialAction: {
           '@type': 'SearchAction',
-          target: 'https://www.ulink.id/search?q={search_term_string}',
+          target: 'https://www.example.com/search?q={search_term_string}',
           'query-input': 'required name=search_term_string'
         }
       },
       {
         '@type': 'SoftwareApplication',
-        name: 'ulink.id QR Generator',
+        name: 'example.com QR Generator',
         applicationCategory: 'WebApplication',
         operatingSystem: 'Web',
         description: 'Generador de códigos QR dinámicos',
-        url: 'https://www.ulink.id',
+        url: 'https://www.example.com',
         image: {
           '@type': 'ImageObject',
-          url: 'https://www.ulink.id/icon-512x512.png',
+          url: 'https://www.example.com/icon-512x512.png',
           width: 512,
           height: 512
         },
@@ -177,15 +177,15 @@ export const useSEO = () => {
    */
   const setAuthSEO = (page: 'login' | 'register' | 'forgot-password') => {
     const titles = {
-      login: 'Iniciar Sesión - ulink.id',
-      register: 'Registrarse - ulink.id',
-      'forgot-password': 'Recuperar Contraseña - ulink.id'
+      login: 'Iniciar Sesión - example.com',
+      register: 'Registrarse - example.com',
+      'forgot-password': 'Recuperar Contraseña - example.com'
     }
 
     const descriptions = {
-      login: 'Inicia sesión en tu cuenta de ulink.id para gestionar tus códigos QR',
-      register: 'Crea tu cuenta gratuita en ulink.id y comienza a generar códigos QR',
-      'forgot-password': 'Recupera el acceso a tu cuenta de ulink.id'
+      login: 'Inicia sesión en tu cuenta de example.com para gestionar tus códigos QR',
+      register: 'Crea tu cuenta gratuita en example.com y comienza a generar códigos QR',
+      'forgot-password': 'Recupera el acceso a tu cuenta de example.com'
     }
 
     setPageSEO({
@@ -200,15 +200,15 @@ export const useSEO = () => {
    */
   const setLegalSEO = (page: 'terms' | 'privacy' | 'cookies') => {
     const titles = {
-      terms: 'Términos y Condiciones - ulink.id',
-      privacy: 'Política de Privacidad - ulink.id',
-      cookies: 'Política de Cookies - ulink.id'
+      terms: 'Términos y Condiciones - example.com',
+      privacy: 'Política de Privacidad - example.com',
+      cookies: 'Política de Cookies - example.com'
     }
 
     const descriptions = {
-      terms: 'Términos y condiciones de uso de ulink.id',
-      privacy: 'Política de privacidad y protección de datos de ulink.id',
-      cookies: 'Política de cookies y tecnologías de seguimiento de ulink.id'
+      terms: 'Términos y condiciones de uso de example.com',
+      privacy: 'Política de privacidad y protección de datos de example.com',
+      cookies: 'Política de cookies y tecnologías de seguimiento de example.com'
     }
 
     setPageSEO({

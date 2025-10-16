@@ -13,7 +13,7 @@ export default defineNuxtRouteMiddleware(async (to) => {
       redirect: 'manual'
     })
     
-    // Si llegamos aquí, algo salió mal
+    // Si llegamos aquí, algo salió mal - la página manejará el error
     return
     
   } catch (err: any) {

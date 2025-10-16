@@ -29,8 +29,8 @@ export interface RefreshTokenPayload {
 // Configuración de clientes
 export const AuthClients = {
   'web-app': {
-    name: 'ulink.id Web App',
-    allowed_origins: ['https://localhost:3000', 'https://ulink.id'],
+    name: 'example.com Web App',
+    allowed_origins: ['https://localhost:3000', 'https://example.com'],
     access_token_lifetime: 604800,    // 7 días
     refresh_token_lifetime: 30        // 30 días
   }
@@ -45,7 +45,7 @@ export function generateAccessToken(user: any, clientId: string = 'web-app'): st
   const payload: Omit<JWTPayload, 'iat' | 'exp'> = {
     sub: user._id.toString(),
     email: user.email,
-    iss: 'ulink-api',
+    iss: 'example-api',
     aud: [clientId],
     jti: generateJTI()
   }
@@ -62,7 +62,7 @@ export function generateRefreshToken(userId: string): string {
   const payload: Omit<RefreshTokenPayload, 'iat' | 'exp'> = {
     sub: userId,
     type: 'refresh',
-    iss: 'ulink-api'
+    iss: 'example-api'
   }
   
   return jwt.sign(payload, JWT_SECRET, {
@@ -122,7 +122,7 @@ export function extractTokenFromHeader(event: any): string {
  * Verifica si un usuario tiene un permiso específico
  */
 export function hasPermission(userRole: string, permission: string): boolean {
-  // Para ulink.id, todos los usuarios autenticados tienen permisos básicos
+  // Para example.com, todos los usuarios autenticados tienen permisos básicos
   const basicPermissions = [
     'qr:create',
     'qr:read',

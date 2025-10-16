@@ -12,8 +12,8 @@ export function configureCORS(event: any) {
     'https://localhost:3000',
     'https://localhost:3001', 
     'https://127.0.0.1:3000',
-    'https://ulink.id',
-    'https://www.ulink.id'
+    'https://example.com',
+    'https://www.example.com'
   ]
   
   // Si hay un cliente API registrado, usar sus orígenes permitidos

@@ -53,7 +53,7 @@
             <DropdownMenuSeparator />
             <DropdownMenuItem @click="navigateTo('/user')">
               <Icon name="lucide:home" class="w-4 h-4 mr-2" />
-              Dashboard
+              Mis QRs
             </DropdownMenuItem>
             <DropdownMenuItem @click="navigateTo('/user/profile')">
               <Icon name="lucide:user" class="w-4 h-4 mr-2" />

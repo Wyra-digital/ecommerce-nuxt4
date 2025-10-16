@@ -68,7 +68,7 @@ export const requireRole = (allowedRoles: string[]) => {
       })
     }
     
-    // Para ulink.id, todos los usuarios autenticados tienen acceso
+    // Para example.com, todos los usuarios autenticados tienen acceso
     return true
   }
 }
@@ -89,7 +89,7 @@ export const requireOwnership = (userIdField: string = 'user_id') => {
       })
     }
     
-    // Para ulink.id, todos los usuarios pueden acceder a sus propios recursos
+    // Para example.com, todos los usuarios pueden acceder a sus propios recursos
     
     // Obtener ID del recurso desde parámetros de ruta o body
     const resourceUserId = getRouterParam(event, userIdField) || 
@@ -209,8 +209,8 @@ export const corsHandler = async (event: any) => {
   const origin = getHeader(event, 'origin')
   const allowedOrigins = [
     'https://localhost:3000',
-    'https://ulink.id',
-    'https://www.ulink.id'
+    'https://example.com',
+    'https://www.example.com'
   ]
   
   if (origin && allowedOrigins.includes(origin)) {

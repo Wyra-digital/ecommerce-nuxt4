@@ -203,7 +203,7 @@
           <section class="mb-8">
             <h2 class="text-2xl font-semibold text-gray-900 mb-4 border-b border-border pb-2">5. Cómo Gestionar las Cookies</h2>
             
-            <h3 class="text-xl font-medium text-foreground mb-3">5.1 Configuración en ulink.id</h3>
+            <h3 class="text-xl font-medium text-foreground mb-3">5.1 Configuración en example.com</h3>
             <div class="bg-blue-50 p-4 rounded-lg mb-4">
               <p class="text-gray-700 mb-3">Puedes gestionar tus preferencias de cookies en cualquier momento:</p>
               <ul class="list-disc pl-6 text-gray-700 space-y-1">
@@ -299,8 +299,8 @@
                 Si tienes preguntas sobre nuestra Política de Cookies, puedes contactarnos:
               </p>
               <ul class="text-gray-700 space-y-1">
-                <li><strong>Email:</strong> helloulink.id</li>
-                <li><strong>Web:</strong> https://ulink.id/legal/cookies</li>
+                <li><strong>Email:</strong> helloexample.com</li>
+                <li><strong>Web:</strong> https://example.com/legal/cookies</li>
                 <li><strong>Respuesta:</strong> Te responderemos en un plazo máximo de 30 días</li>
               </ul>
             </div>
@@ -316,9 +316,9 @@ import { gsap } from 'gsap'
 
 // Meta tags para SEO
 useHead({
-  title: 'Política de Cookies - ulink.id',
+  title: 'Política de Cookies - example.com',
   meta: [
-    { name: 'description', content: 'Política de cookies de ulink.id. Conoce qué cookies utilizamos y cómo gestionar tus preferencias de privacidad en nuestro servicio de códigos QR.' },
+    { name: 'description', content: 'Política de cookies de example.com. Conoce qué cookies utilizamos y cómo gestionar tus preferencias de privacidad en nuestro servicio de códigos QR.' },
     { name: 'robots', content: 'index, follow' }
   ]
 })
